@@ -1,0 +1,15 @@
+h1{color: #84422d;
+text-align: center;}
+p{font: size 18px;
+    line-height: 1.5em;
+color: #1c1d1f;}
+.contenedor{
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid #BE6841;
+    padding: 20px;
+}
+.imagencon{
+    height: 10;
+    width: 150px;
+}
